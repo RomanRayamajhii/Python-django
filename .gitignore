@@ -2,12 +2,12 @@
 __pycache__/
 *.py[cod]
 
-# Virtual environment
+# Virtual environments
 .venv/
 venv/
 env/
 
-# Django files
+# Django database
 *.sqlite3
 
 # Environment variables
@@ -19,3 +19,7 @@ env/
 # IDE settings
 .vscode/
 .idea/
+
+# Python testing
+.pytest_cache/
+.coverage
