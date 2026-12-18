@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Here is the home_details</h2>
+    <h1>Title:{{post.title|upper}}</h1>
+    <p><b>Content:</b>{{post.content}}</p>
+    <p><b>Created At:</b>{{post.CREATED_AT}}</p>
+    <p><b>Comments:</b>{{post.comment|linebreaks}}</p>
+    <p><b>Comments:</b>{{post.comment}}</p>
+    <p><b>Comments:</b>{{post.comment}}</p>
+    <p><b>Price:</b>{{post.price}}</p>
+    <p><b>Price +(10):</b>{{post.price|add:10}}</p>
+</body>
+</html>
